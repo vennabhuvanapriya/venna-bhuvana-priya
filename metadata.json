@@ -1,0 +1,5 @@
+{
+  "name": "cinesync",
+  "description": "A simple recommendation system that suggests movies based on user ratings using Gemini AI.",
+  "requestFramePermissions": []
+}
